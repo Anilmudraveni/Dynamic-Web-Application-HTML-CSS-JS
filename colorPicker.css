@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.card {
+    padding-top: 30px;
+    height: 100vh;
+}
+
+.heading {
+    font-family: Roboto;
+    font-size: 36px;
+    color: #222222;
+    font-weight: bold;
+}
+
+.b1 {
+    background-color: #e0e0e0;
+    color: #222222;
+    font-size: 12px;
+    height: 65px;
+    width: 65px;
+    border-radius: 10px;
+}
+
+.b2 {
+    background-color: #6fcf97;
+    color: #222222;
+    font-size: 12px;
+    height: 65px;
+    width: 65px;
+    border-radius: 10px;
+}
+
+.b3 {
+    background-color: #56ccf2;
+    color: #222222;
+    font-size: 12px;
+    height: 65px;
+    width: 65px;
+    border-radius: 10px;
+}
+
+.b4 {
+    background-color: #bb6bd9;
+    color: #222222;
+    font-size: 12px;
+    height: 65px;
+    width: 65px;
+    border-radius: 10px;
+}
+
+.para {
+    margin: 10px;
+    background-color: #222222;
+    color: #ffffff;
+    border-radius: 7px;
+    height: 45px;
+    padding-top: 12px;
+    font-family: Roboto;
+    font-weight: bold;
+}
+
+.description {
+    font-family: "Open Sans";
+    font-size: 18px;
+    text-align: center;
+    padding-bottom: 20px;
+}
